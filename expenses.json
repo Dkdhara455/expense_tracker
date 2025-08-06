@@ -1,0 +1,14 @@
+[
+  {
+    "amount": 4000.0,
+    "category": "Transport",
+    "description": "home to ofc",
+    "date": "2025-08-06 13:00:40"
+  },
+  {
+    "amount": 3000.0,
+    "category": "Food",
+    "description": "monthly food",
+    "date": "2025-08-06 13:00:57"
+  }
+]
