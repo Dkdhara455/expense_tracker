@@ -96,4 +96,4 @@ def main():
 if __name__ == "__main__":
     main()
 
-#this program help to track your payment history
+#this program help to track your expenses
